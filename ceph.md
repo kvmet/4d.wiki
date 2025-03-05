@@ -1,4 +1,6 @@
-# Ship
+# Ceph
+
+Ceph is the spaceship
 
 In general the ship is designed to be durable, reliable, low/easy maintenance, upgradable, and efficient.
 
