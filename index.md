@@ -12,7 +12,7 @@ link test
 
 1. [[First Contact]]
 
-[[Different Display text|First Contact]]
+[[Different Display text|Three word Page]]
 
 ## Codex
 
