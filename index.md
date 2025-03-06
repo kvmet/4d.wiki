@@ -12,6 +12,8 @@ link test
 
 1. [[First Contact]]
 
+[[First Contact|Different display text]]
+
 ## Codex
 
 [[Ship]]
