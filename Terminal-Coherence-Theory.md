@@ -16,7 +16,7 @@ Terminal Coherence Theory (TCT) is a philosophical and theoretical framework foc
 - The total quantity of Information in the universe remains constant, but cosmic expansion and increasing entropy lead to decreasing Information Density
 - Pattern Recognition must operate against an ever-rising Universal Noise Floor
 - Information Coherence requires maintaining Signal-to-Noise Ratio above critical thresholds while remaining stable against quantum state transitions
-- As entropy increases, Information becomes progressively less compressible, requiring evolution toward new storage methods
+- As entropy increases, Information becomes progressively less compressible, requiring evolution toward new storage and encoding methods
 
 #### Quantum Framework
 - Quantum Coherence demonstrates the possibility of maintaining stable Information patterns
