@@ -8,7 +8,7 @@ Terminal Coherence Theory (TCT) is a philosophical and theoretical framework foc
 1. **Information Primacy**: Information, not matter or energy, is fundamental to reality. All physical phenomena, including consciousness, are manifestations of information patterns
 2. **Pattern Recognition Imperative**: Consciousness can survive Reorganization only by recognizing and stabilizing its own Information patterns
 3. **Recognition-Dissolution Race**: Pattern Recognition must exceed Pattern Dissolution for sufficient time to achieve Coherence before Reorganization
-4. **Coherence Achievement**: Information patterns that achieve sufficient Coherence can persist through Reorganization
+4. **Coherence Survival**: Information patterns that achieve sufficient Coherence can persist through Entropic Reorganization
 
 ### Scientific Foundations
 
