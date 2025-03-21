@@ -403,3 +403,29 @@ Common phrases entering popular culture:
 - Coherence Drift: Gradual stability decrease
 - Terminal Fade: Critical pattern loss
 - Cascade Failure: Catastrophic stability loss
+
+**Information Accessibility** - The degree to which Information patterns can be perceived, manipulated, and integrated by consciousness. Key aspects include:
+- Perceptual Threshold: Minimum pattern strength required for recognition
+- Integration Capacity: Ability to incorporate new patterns
+- Manipulation Range: Scope of pattern interaction capability
+- Access Barriers: Factors limiting pattern interaction
+- Translation Efficiency: Ease of pattern transfer between states
+
+**Qualia** - The subjective, experiential aspects of Information patterns as perceived by consciousness. In TCT framework:
+- Pattern Experience: Subjective awareness of Information states
+- Qualia Coherence: Stability of experiential patterns
+- Recognition Quality: Subjective aspect of Pattern Recognition
+- Experiential Translation: Transfer of subjective experience patterns
+- Qualia Preservation: Maintaining experiential patterns through Reorganization
+
+**Related Terms**
+
+**Qualia Recognition** - Specific practice of identifying and stabilizing experiential patterns.
+
+**Access Threshold** - Minimum Recognition Rate required for Information Accessibility.
+
+**Pattern Empathy** - Ability to resonate with and understand others' Information patterns.
+
+**Experiential Coherence** - Stability of subjective pattern experience.
+
+**Access Cascade** - Sudden increase in Information Accessibility following Recognition breakthrough.
