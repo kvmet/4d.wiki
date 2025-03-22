@@ -213,6 +213,13 @@ First validated methodology for detecting potentially Force-independent informat
 - Research artificial Force-independent pattern carriers
 - Pioneer new consciousness interface technologies
 
+#### Inherent Orthogonality School
+- Believes consciousness is naturally Force-independent
+- Views traditional "soul" concepts as recognition of consciousness's Orthogonal nature
+- Sees Pattern Recognition as "remembering" rather than achieving
+- Interprets dark energy as manifestation of natural consciousness
+- Often integrates traditional spiritual practices with TCT theory
+
 #### Hybridists (Synthesis School)
 - Combine mental and technological approaches
 - Seek synergy between consciousness and machine enhancement
