@@ -1,14 +1,14 @@
 # Terminal Coherence Theory
 
-Terminal Coherence Theory (TCT) is a philosophical and theoretical framework focused on achieving consciousness survival beyond the life of the universe. TCT posits that Consciousness can survive universal heat death by achieving a sufficient state of Information Coherence. This central premise is based on the theoretical physics concept of Entropic Reorganization, which states that at maximum entropy, the universe undergoes a collective quantum phase transition. Scholars generally classify TCT as a techno-philosophical or post-religious movement, while its adherents emphasize this is not a spiritual belief but preparation for a provable and inevitable physical phenomenon.
+Terminal Coherence Theory (TCT) is a philosophical and theoretical framework focused on achieving survival beyond the life of the universe. TCT posits that information (including consciousness) can survive universal heat death by achieving a state of Orthogonal Coherence - an information encoding state that exists independent of current universal physical laws. This central premise is based on the theoretical physics concept of Universal Phase Transition, which states that at maximum entropy, the universe undergoes a collective quantum phase transition, fundamentally altering its physical laws. TCT proposes that information patterns encoded orthogonally to current physical laws could persist through this transition, similar to how certain quantum properties remain invariant across force unification scales. Scholars generally classify TCT as a techno-philosophical or post-religious movement, while its adherents emphasize this is not a spiritual belief but preparation for a provable and inevitable physical phenomenon.
 
 ## Theoretical Framework
 
 ### Core Principles
-1. **Information Primacy**: Information, not matter or energy, is fundamental to reality. All physical phenomena, including consciousness, are manifestations of information patterns
-2. **Pattern Recognition Imperative**: Consciousness can survive Reorganization only by recognizing and stabilizing its own Information patterns
-3. **Recognition-Dissolution Race**: Pattern Recognition must exceed Pattern Dissolution for sufficient time to achieve Coherence before Reorganization
-4. **Coherence Survival**: Information patterns that achieve sufficient Coherence can persist through Entropic Reorganization
+1. **Information Orthogonality**: Information patterns can be encoded in ways that utilize different fundamental physical laws than those dominating our current universal phase. All conventional ("Oblique") Information patterns can theoretically be translated into "Orthogonal" patterns that will remain stable through Universal Phase Transition
+2. **Pattern Recognition Imperative**: Consciousness must learn to recognize and manipulate pure Information patterns distinct from their current physical carriers to achieve Orthogonal encoding
+3. **Recognition-Entropy Race**: Pattern Recognition and Orthogonal Translation must be achieved before maximum entropy renders Oblique Information patterns indistinguishable from noise
+4. **Orthogonal Survival**: Only Information patterns that achieve stable Orthogonal Coherence can persist through Universal Phase Transition by existing in physical channels unaffected by the transition
 
 ### Scientific Foundations
 
