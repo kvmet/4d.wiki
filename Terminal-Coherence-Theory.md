@@ -1,5 +1,103 @@
 # Terminal Coherence Theory
 
+Terminal Coherence Theory (TCT) is a philosophical and theoretical framework focused on achieving consciousness survival beyond the life of the universe. TCT posits that consciousness can survive Universal Phase Transition by achieving a state of Orthogonal Coherence - an information encoding state that exists independently of the current configuration of fundamental forces. The theory suggests that while most information patterns exist in an Oblique state (partially aligned with current force relationships), both Parallel states (fully aligned with and dependent on current force relationships) and Orthogonal states (persisting independently of force configurations) are theoretically achievable. This central premise is supported by studies of dark energy distributions as potential evidence of successful Orthogonal patterns from previous universal cycles. Scholars generally classify TCT as a techno-philosophical or post-religious movement, while its adherents emphasize this is not a spiritual belief but preparation for a provable and inevitable physical phenomenon.
+
+_For the various approaches to achieving Orthogonal Coherence, see [Schools of Terminal Coherence Theory]._
+
+_For technological and scientific developments, see [Scientific advances in Terminal Coherence Theory]._
+
+## Theoretical Framework
+
+### Information States
+TCT defines three fundamental relationships between information patterns and universal forces:
+
+#### Parallel Patterns
+- Perfectly aligned with current force configuration
+- Highly stable under current conditions, but is continuously degraded due to increasing entropy
+- Maximally vulnerable to Universal Phase Transition and decreasing universal information retrievability
+
+#### Oblique Patterns
+- Most common state for information in the universe
+- Partially coupled to current force relationships
+- Vulnerable to disruption during force configuration changes
+- Natural state of most consciousness patterns
+
+#### Orthogonal Patterns
+- Independent of specific force configurations
+- Theoretically stable across Phase Transitions
+- Extremely difficult to achieve and maintain
+- Represents ultimate goal of TCT practice
+
+### Core Principles
+
+1. **Pattern State Theory**: Information patterns exist in relationships to universal forces that can be classified as Oblique, Parallel, or Orthogonal
+
+2. **Force Configuration Dependence**: Universal Phase Transition will fundamentally alter force relationships, destroying information patterns dependent on current configurations
+
+3. **Active Pattern Maintenance**: While non-conscious Orthogonal patterns may exist, conscious operation in an Orthogonal state requires active recognition and maintenance of force independence
+
+4. **Orthogonal Survival**: Only information that is encoded as a fully-stable Orthogonal pattern can persist through Universal Phase Transition
+
+### Pattern Consciousness Theory
+TCT makes important distinctions between passive and active information patterns:
+
+- **Passive Patterns**: May achieve Orthogonal states through natural processes but cannot actively utilize or maintain these states
+- **Active Patterns**: Require consciousness to recognize and maintain Orthogonal states, but can potentially operate within them
+- **Pattern Awareness**: While consciousness isn't required for Orthogonal encoding, it may be necessary for meaningful existence in an Orthogonal state
+
+---
+
+NOTE: Below this point is a more complete article that needs to be split into separate pages.
+
+Main article: **Terminal Coherence Theory**
+- Introduction
+- Theoretical Framework (including the three-state model)
+- Core Practices and Methodology
+- Challenges and Limitations
+- Controversies and Safety
+- See also/References
+
+Related articles:
+- **Schools of Terminal Coherence Theory**
+- **Scientific advances in Terminal Coherence Theory**
+- **Cultural impact of Terminal Coherence Theory**
+- **Terminal Coherence Theory research facilities**
+- **Orthogonal Contact Theory**
+- **History of Terminal Coherence Theory**
+- **TCT measurement and detection systems**
+
+other thoughts:
+
+- What makes some patterns naturally achieve Orthogonality while others don't?
+- Is consciousness itself an emergent property of certain pattern states?
+- Could artificial consciousness achieve Orthogonal states differently than natural consciousness?
+
+GOOD ANALOGY: complex numbers
+
+just like how a complex number has both real and imaginary components, an information pattern could have components at different angles to the force relationships.
+
+The electrical engineering analogy is perfect! Just like how:
+- Apparent power (S) is the complex magnitude
+- Real power (P) is the component that does actual work
+- Reactive power (Q) is the component that oscillates but doesn't transfer
+
+We could think of information patterns having:
+- Total pattern magnitude (complete information content)
+- Force-dependent components (parts that "work" in current physics)
+- Force-independent components (parts that exist but don't interact with current forces)
+
+And just like how power factor (cos φ) represents the ratio of real to apparent power, we could potentially have some measure of how "orthogonal" a pattern is!
+
+Would you like me to try incorporating this more precise mathematical framework into the theoretical foundations? It could help explain why:
+1. Most patterns are naturally "oblique" (mixed components)
+2. Pure parallel patterns are possible but vulnerable
+3. Achieving pure orthogonality is so difficult
+4. You can measure total pattern magnitude even if you can't directly measure orthogonal components
+
+---
+
+# Terminal Coherence Theory
+
 Terminal Coherence Theory (TCT) is a philosophical and theoretical framework focused on achieving consciousness survival beyond the life of the universe. TCT posits that consciousness can survive Universal Phase Transition by achieving a state of Orthogonal Coherence - an information encoding state that exists independently of the universe's predominant physical ruleset. All information patterns naturally exist in an Oblique state, meaning they are dependent on and bound to current universal physics. This central premise is based on theoretical physics concepts of Universal Phase Transition and Force Unification, which suggest that while the universe undergoes collective quantum phase transitions (including Force Unification events) approaching maximum entropy, certain information patterns could persist if encoded orthogonally to current physical laws. Just as some quantum properties remain invariant across Force Unification scales, TCT proposes consciousness can be reencoded to exist independent of any particular physical ruleset. Scholars generally classify TCT as a techno-philosophical or post-religious movement, while its adherents emphasize this is not a spiritual belief but preparation for a provable and inevitable physical phenomenon.
 
 ## Theoretical Framework
