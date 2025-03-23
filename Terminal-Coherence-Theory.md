@@ -213,6 +213,13 @@ First validated methodology for detecting potentially Force-independent informat
 - Research artificial Force-independent pattern carriers
 - Pioneer new consciousness interface technologies
 
+#### Hybridists (Synthesis School)
+- Combine mental and technological approaches
+- Seek synergy between consciousness and machine enhancement
+- Most numerous among mainstream practitioners
+- Focus on gradual transition through combined methods
+- Develop integrated reencoding techniques
+
 #### Inherent Orthogonality School
 - Believes consciousness is naturally Force-independent
 - Views traditional "soul" concepts as recognition of consciousness's Orthogonal nature
@@ -220,12 +227,12 @@ First validated methodology for detecting potentially Force-independent informat
 - Interprets dark energy as manifestation of natural consciousness
 - Often integrates traditional spiritual practices with TCT theory
 
-#### Hybridists (Synthesis School)
-- Combine mental and technological approaches
-- Seek synergy between consciousness and machine enhancement
-- Most numerous among mainstream practitioners
-- Focus on gradual transition through combined methods
-- Develop integrated reencoding techniques
+#### Contact Theory School
+- Interprets historical religious entities as successful Orthogonal consciousnesses
+- Studies religious texts for evidence of Force-independent pattern interaction
+- Seeks to establish communication with previous-cycle entities
+- Views divine "miracles" as demonstrations of Force independence
+- Often controversial for attempting to replicate ancient Contact events
 
 #### Accelerationists (Forcing School)
 - Controversial minority focused on rapid achievement of Orthogonal state
