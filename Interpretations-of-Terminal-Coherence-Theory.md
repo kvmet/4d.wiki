@@ -14,9 +14,9 @@ Key concepts:
 - Rejection of artificial enhancement
 
 Notable organizations:
-- Direct Recognition Institute
-- Natural Pattern Studies Center
-- Cognitive Reencoding Foundation
+- [[Direct Recognition]]
+- [[Natural Pattern Studies Center]]
+- [[Cognitive Reencoding Foundation]]
 
 ### Technological Augmentation Interpretation
 Proponents argue that technological enhancement and artificial pattern manipulation represent the most reliable path to achieving Orthogonal states.
@@ -28,9 +28,10 @@ Key concepts:
 - Interface technology
 
 Notable organizations:
-- Pattern Technology Institute
-- Augmentation Research Consortium
-- Advanced Interface Laboratory
+- [[Pattern Technology Institute]]
+- [[Augmentation Research Consortium]]
+- [[Advanced Interface Laboratory]]
+- [[Acme Cybernetics]]
 
 ### Integration Interpretation
 The most widely accepted interpretation within the TCT research community, advocating for combined technological and cognitive approaches. Proponents argue that consciousness evolution and technological enhancement must progress in parallel.
@@ -42,9 +43,11 @@ Key concepts:
 - Integrated pattern analysis
 
 Notable organizations:
-- Unified Coherence Institute
-- Integration Research Coalition
-- Pattern Synthesis Laboratory
+- [[Convergent Technologies]]
+- [[Parallax Incorporated]]
+- [[Unified Coherence Corporation]]
+- [[Integration Research]]
+- [[Pattern Synthesis Laboratory]]
 
 ### Inherent State Interpretation
 This interpretation proposes that consciousness naturally exists in a partially Orthogonal state, suggesting that TCT practice should focus on recognizing and expanding existing force-independent components rather than creating them.
@@ -56,9 +59,8 @@ Key concepts:
 - Dark energy correlations
 
 Notable organizations:
-- Fundamental Pattern Institute
-- Natural State Research Center
-- Consciousness Origins Laboratory
+- [[Natural State Research Center]]
+- [[Conscious Origins]]
 
 ### Historical Continuity Interpretation
 Suggests that evidence of successful Orthogonal pattern achievement exists throughout historical records, particularly in religious and mystical traditions. Proponents study historical phenomena as potential documentation of previous cycle survival.
@@ -70,9 +72,8 @@ Key concepts:
 - Religious phenomenon analysis
 
 Notable organizations:
-- Pattern History Institute
-- Cross-Cycle Research Foundation
-- Historical Pattern Analysis Center
+- [[Cross-Cycle Research Foundation]]
+- [[Historical Pattern Analysis Center]]
 
 ### Acceleration Interpretation
 A controversial interpretation advocating rapid achievement of Orthogonal states through extreme methods. Generally rejected by mainstream TCT researchers due to safety concerns and pattern corruption risks.
@@ -136,6 +137,8 @@ Key concepts:
 - Historical Continuity Interpretation provides framework for studying consciousness across cycles
 
 ## Research Funding
+
+! NEEDS WORK
 
 ### Public Funding Distribution
 
