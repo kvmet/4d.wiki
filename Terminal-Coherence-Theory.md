@@ -187,6 +187,8 @@ TCT distinguishes between passive and active information patterns:
 - Include more about dark energy field manipulation
 - Add details about consciousness pattern backup systems
 
+----- make sure to point out connections to information theory, compression, encryption, etc. etc.
+
 4. New sections needed:
 - "TCT Measurement and Detection Systems" (separate article)
 - "Pattern Recognition Technology" (separate article)
