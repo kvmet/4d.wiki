@@ -2,9 +2,9 @@
 
 Scientific Advances in Terminal Coherence Theory encompasses the technological developments and research infrastructure that have emerged from Terminal Coherence Theory (TCT). These advances focus primarily on pattern state detection, information processing, and consciousness technology applications.
 
-_For the theoretical framework, see [Terminal Coherence Theory]._
+_For the theoretical framework, see [[Terminal Coherence Theory]]._
 
-_For mathematical foundations, see [Terminal Coherence Pattern States]._
+_For mathematical foundations, see [[Terminal Coherence Pattern States]]._
 
 ## Detection Systems
 
@@ -120,12 +120,12 @@ Emerging research areas include:
 - Dark energy manipulation attempts
 
 ## See Also
-- Terminal Coherence Theory
-- Terminal Coherence Pattern States
-- Pattern Recognition Technology
-- TCT Research Facilities
-- Consciousness Pattern Transfer
-- Dark Energy Studies
+- [[Terminal Coherence Theory]]
+- [[Terminal Coherence Pattern States]]
+- [[Pattern Recognition Technology]]
+- [[TCT Research Facilities]]
+- [[Consciousness Pattern Transfer]]
+- [[Dark Energy Studies]]
 
 ## External Links
 - International TCT Research Coalition
