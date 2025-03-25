@@ -85,8 +85,8 @@ Key concepts:
 - Extreme recognition techniques
 
 Notable organizations:
-- PatternBase
-- NonOrthogonal
+- [[PatternBase]]
+- [[NonOrthogonal]]
 
 *Note: Research organizations following this interpretation are subject to strict regulatory oversight due to safety concerns.*
 
