@@ -4,7 +4,7 @@ Terminal Coherence Theory (TCT) is a philosophical and theoretical framework foc
 
 _For the various approaches to achieving Orthogonal Coherence, see [Schools of Terminal Coherence Theory]._
 
-_For detailed mathematical treatment, see [Terminal Coherence Pattern States]._
+_For detailed mathematical treatment, see [[Terminal Coherence Pattern States]]._
 
 _For technological and scientific developments, see [Scientific advances in Terminal Coherence Theory]._
 
@@ -171,6 +171,13 @@ TCT distinguishes between passive and active information patterns:
 
 ///////////////////////////////
 
+scientific journals:
+
+- Journal of Universal Physics
+- Transactions on Pattern Recognition
+- Galactic Review of Consciousness Studies
+- Deep Space Research Quarterly
+- Journal of Force-Independent Systems
 
 ------
 
