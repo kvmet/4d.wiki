@@ -1,0 +1,3 @@
+Company that developed the technology for [[Pattern Capture]]. Generally, PatternBase is considered to be a fringe scientific group that has questionable scientific practices although their genuine advancements in Pattern Capture technology keep them relevant.
+
+Many people, especially members of the PatternBase forums, choose to donate their conscious information patterns to PatternBase to allow for this research.
