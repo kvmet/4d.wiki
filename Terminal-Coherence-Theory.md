@@ -2,11 +2,11 @@
 
 Terminal Coherence Theory (TCT) is a philosophical and theoretical framework focused on achieving consciousness survival beyond the life of the universe. TCT posits that consciousness can survive Universal Phase Transition by achieving a state of Orthogonal Coherence - an information encoding state that exists independently of the current configuration of fundamental forces. The theory suggests that information patterns can be understood through their angular relationships to force configurations, similar to components of complex numbers: Oblique patterns (having mixed force-dependent and independent components), Parallel patterns (fully aligned with and dependent on current force relationships), and Orthogonal patterns (existing independently of force configurations). This central premise is supported by studies of dark energy distributions as potential evidence of successful Orthogonal patterns from previous universal cycles. Scholars generally classify TCT as a techno-philosophical or post-religious movement, while its adherents emphasize this is not a spiritual belief but preparation for a provable and inevitable physical phenomenon.
 
-_For the various approaches to achieving Orthogonal Coherence, see [Schools of Terminal Coherence Theory]._
+_For the various approaches to achieving Orthogonal Coherence, see [[Interpretations of Terminal Coherence Theory]]._
 
 _For detailed mathematical treatment, see [[Terminal Coherence Pattern States]]._
 
-_For technological and scientific developments, see [Scientific advances in Terminal Coherence Theory]._
+_For technological and scientific developments, see [[Scientific advances in Terminal Coherence Theory]]._
 
 ## Overview
 
@@ -191,6 +191,10 @@ TCT distinguishes between passive and active information patterns:
 - "TCT Measurement and Detection Systems" (separate article)
 - "Pattern Recognition Technology" (separate article)
 - "History of Terminal Coherence Theory" (separate article)
+
+//////
+
+I feel likeI want to include the term "qualia" somewhere. It just seems like a cool term. Maybe it could be adapted a bit to refer to conscious information patterns?
 
 ////////////////////////////
 
