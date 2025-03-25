@@ -1,6 +1,6 @@
 # Interpretations of Terminal Coherence Theory
 
-Terminal Coherence Theory has given rise to several major interpretations regarding the nature of consciousness patterns and methods of achieving Orthogonal states. While all interpretations accept the core theoretical framework of TCT, they differ significantly in their approach to pattern recognition and reencoding methods.
+[[Terminal Coherence Theory]] has given rise to several major interpretations regarding the nature of consciousness patterns and methods of achieving Orthogonal states. While all interpretations accept the core theoretical framework of TCT, they differ significantly in their approach to pattern recognition and reencoding methods.
 
 ## Major Interpretations
 
